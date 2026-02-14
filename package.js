@@ -1,0 +1,14 @@
+{
+  "name": "brainrot-sorter",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
